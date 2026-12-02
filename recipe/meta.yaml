@@ -1,5 +1,5 @@
 {% set name = "rocrate" %}
-{% set version = "0.16.0" %}
+{% set version = "0.17.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rocrate-{{ version }}.tar.gz
-  sha256: eafd31adf0f6c0603eb68ff6e0f1f9f82028f7ffd345a7fe485eecee8240d485
+  sha256: 72d2e72a5e6c7e5a43c9772e56d6766a35f823900ece0f6845c19db567747699
 
 build:
   entry_points:
